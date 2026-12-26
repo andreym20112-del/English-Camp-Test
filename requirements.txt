@@ -1,0 +1,8 @@
+streamlit>=1.52
+fpdf2>=2.8
+uharfbuzz
+sqlalchemy>=2
+pandas
+openpyxl
+pillow
+# psycopg2-binary   # solo si usas Postgres (DATABASE_URL)
